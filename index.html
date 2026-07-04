@@ -614,7 +614,7 @@ body{
   <section class="screen" id="screen-timer">
     <div class="top-reset"><button class="btn-end-game" id="btn-end-3">Terminar juego</button></div>
     <div class="mini-score" id="score-2"></div>
-    <div class="timer-word marker-font" id="timer-word">Palabra</div>
+    <div class="timer-word marker-font" id="timer-word">¡A dibujar!</div>
     <div class="timer-wrap">
       <div class="timer-row">
         <div class="marker-timer">
@@ -884,7 +884,6 @@ document.getElementById("btn-start-timer").addEventListener("click", () => {
 
 function startTimer(){
   state.timeLeft = state.turnDuration;
-  document.getElementById("timer-word").textContent = state.currentWord.word;
   renderMiniScore("score-2");
   updateTimerUI();
   showScreen("screen-timer");
